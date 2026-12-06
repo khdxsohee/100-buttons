@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100 Buttons — Accessible, copy-paste ready</title>
+  <meta name="description" content="100 production-ready, accessible button styles. Zero dependencies." />
+  <link rel="stylesheet" href="styles/buttons.css" />
+  <style>
+    :root {
+      --page-bg: #0f1115;
+      --page-fg: #e6e8ee;
+      --page-muted: #8a90a2;
+      --card-bg: #161922;
+      --card-border: #232733;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --page-bg: #f7f8fa;
+        --page-fg: #12151c;
+        --page-muted: #5b6172;
+        --card-bg: #ffffff;
+        --card-border: #e5e7eb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--page-bg);
+      color: var(--page-fg);
+      line-height: 1.5;
+    }
+    header {
+      padding: 4rem 1.5rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin: 0 0 0.75rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--page-muted);
+      font-size: 1.125rem;
+      margin: 0 0 1.5rem;
+      max-width: 60ch;
+    }
+    .meta {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      color: var(--page-muted);
+      font-size: 0.9rem;
+    }
+    .meta a { color: inherit; }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem 6rem;
+    }
+    section {
+      margin-top: 3rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--card-border);
+      color: var(--page-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.85rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+    .cell {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1.5rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100px;
+    }
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(120%);
+      background: #111;
+      color: #fff;
+      padding: 0.75rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      transition: transform 0.25s ease;
+      z-index: 100;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>100 Buttons</h1>
+    <p class="subtitle">
+      A curated collection of production-ready, accessible button styles.
+      No frameworks. No dependencies. Click any button to copy its CSS.
+    </p>
+    <div class="meta">
+      <span>MIT License</span>
+      <span>•</span>
+      <span>~15 KB gzipped</span>
+      <span>•</span>
+      <a href="https://github.com/yourusername/100-buttons">GitHub</a>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>
